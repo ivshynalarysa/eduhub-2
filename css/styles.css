@@ -5,7 +5,7 @@
 }
 
 
-body { font-family: Roboto, sans-serif; color:#434455;
+body { font-family: Montserrat, sans-serif; color:#434455;
      font-weight: regular; font-size: 16px;
       background-color: #ffffff; margin: 0;}
 
@@ -16,10 +16,10 @@ h1, h2, h3, p {margin: 0;}
 img {display: block; max-width: 100%; height: auto;}
 
 .container { 
-     
+     width: 870px;
     
-    margin: 0 auto;
-    padding: 0 15px;
+    margin: 0 ;
+   
 }
 .section {padding-top: 26px; padding-bottom: 40px;}
 
@@ -29,27 +29,39 @@ img {display: block; max-width: 100%; height: auto;}
 
 
 /*button section 1*/
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 70px;
+    width: 100%;
+    height: 100%;
+    
+    opacity: 0.5;
+}
 .section-main-title {
+position: relative;
     background-color: #2e2f42; 
-    background-image: linear-gradient(
-        rgba(46, 47, 66, 0.5),
-        rgba(46, 47, 66, 0.5)),  
-    url(../images/Screenshot\ 2026-01-21\ 134744.png);
+    background-image: 
+    url(../images/Screenshot\ 2026-02-06\ 224846.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    max-width: 1440px;
-    margin: 0 auto;
+   
+    height: 100vh;
+
     align-items: center; padding: 20px 0 300px;}
     .logo{
+        position: absolute;
+top: 70px;
         display: flex;
         align-items: center;
-        justify-content: center;
-        gap: 16px;
-    }
+        padding-left: 120px;
+        gap: 6px;
+            }
 .main-title { 
-    font-size: 34px;
-    font-weight: 600;
+    font-family: poppins, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
     line-height: 1.07; 
     text-align: center; 
     letter-spacing: 0.02em;
@@ -57,49 +69,74 @@ img {display: block; max-width: 100%; height: auto;}
 .logo-eduhub{
     
    
-    width: 80px;
-    height: 44px;
+    width: 74px;
+    height: 42px;
 }
 .great-britain{
-   text-align: right;
-   padding-right: 90px;
+   position: absolute;
+   top: 40px;
+   left: 260px;
     font-size: 16px;
     line-height: 1.07;
     letter-spacing: 0.02em;
     color: #ffffff;
 }
 .sub-title-homepage{
-    font-size: 38px;
-    font-weight: 1000;
+    position: absolute;
+    width: 400px;
+    
+
+    left: 492px;
+    font-size: 22px;
+    font-weight: 600;
     line-height: 1.07;
     text-align: center;
     letter-spacing: 0.06em;
     color: #ffffff;
-    margin-top: 200px;
-    margin-bottom: 200px;
+    
+}
+.main-text{
+    position: absolute;
+    width: 800px;
+    top: 460px;
+    left: 124px;
+    font-size: 46px;
+    line-height: 1.0;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+}.main-text-span{
+    color: yellow;
 }
 
 .time {
+    position: absolute;
+    bottom: 150px;
+    left: 120px;
     display: flex;
     justify-content: center;
 
-    gap: 20px;
-    font-size: 20px;
-    font-weight: bold;
+    gap: 24px;
+    font-size: 30px;
+    font-weight: 800;
     line-height: 1.07;
     text-align: center;
-    letter-spacing: 0.02em;
-    color: #ffffff;
+    letter-spacing: 0.06em;
+    color: yellow;
 }
 
 .time-text{
     border-radius: 12px;
-    border: 2px solid #ffffff;
+    border: 3px solid #ffffff;
     padding: 6px 10px;
 }
 .adress{
-    font-size: 14px;
+    position: absolute;
+    bottom: 86px;
+    left: 120px;
+    font-size: 24px;
     line-height: 1.07;
+    font-weight: 700;
     text-align: center;
     letter-spacing: 0.02em;
     color: #ffffff;
